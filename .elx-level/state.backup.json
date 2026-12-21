@@ -1,87 +1,66 @@
 {
   "schema_version": "2.0",
-  "workflow_version": "3.0",
+  "workflow_version": "3.2",
   "project_id": "elx-library-333a1b57",
   "level": 1,
-  "stage": "req-028-video-parsing-strategy",
+  "stage": "release-prep-1.1.0",
   "gate": null,
-  "status": "completed",
-  "risk": "R1",
-  "execution_policy": "AUTO",
+  "status": "in_progress",
+  "risk": "R2",
+  "execution_policy": "CONFIRM",
   "permissions": {
     "allow_push_own_branch": false,
     "allow_create_draft_pr": false
   },
   "current_task": {
-    "id": "REQ-028",
+    "id": "RELEASE-110",
     "owner": "项目负责人（当前用户）",
-    "summary": "补充模型原生看视频前置确认、交叉验证询问与 Gemini YouTube 优先路由指引",
-    "scope": "更新 Skill 指引、模板、README 文字与 LEVEL 1 项目文档，并完成回归与链接校验",
-    "out_of_scope": "修改脚本协议与 onboarding.json 结构、升级本机全局安装、发布 GitHub、改动真实飞书内容",
+    "summary": "1.1.0 本地打包校验、本机 Skill/MCP 备份同步与 GitHub 发布清单准备",
+    "scope": "同步 1.1.0 版本号与 CHANGELOG、构建并核验 Skill/MCP ZIP 及 SHA256SUMS、备份升级本机 Skill 与本地 MCP 副本、生成发布文档并完成 ELX Level 验证；远端推送与 Release 待确认",
+    "out_of_scope": "未经再次确认执行远端 push/Tag/Release、强推改写历史、删除旧备份或旧包、修改真实飞书内容或个人状态",
     "paths": [
-      "skills/elx-magic-study",
-      "docs",
-      "README.md",
+      "package.json",
+      "CHANGELOG.md",
       "DOCUMENT_MAP.md",
+      "skills/elx-magic-study",
+      "mcp",
+      "docs",
       ".elx-level"
     ],
-    "next_step": "按需确认是否同步本机 Skill 安装、本地提交或打包发布；既有书屋转博客配图画风待办保留。"
+    "next_step": "向用户展示 1.1.0 远端 main / Tag / Release 与 3 个附件 SHA-256 清单，经确认后执行发布与下载回读。"
   },
   "artifacts": [
     {
-      "path": "docs/progress/PROG-023-video-parsing-strategy.md",
-      "summary": "REQ-028 视频解析前置确认与 Gemini YouTube 优先路由规则实施与核验记录"
+      "path": "docs/releases/PACKAGE-1.1.0.md",
+      "summary": "1.1.0 本地包、本机备份同步核验及待确认远端发布清单"
     },
     {
-      "path": "skills/elx-magic-study/references/reading-tools.md",
-      "summary": "视频解析前置确认与方案路由规范正文"
+      "path": "docs/releases/RELEASE-NOTES-1.1.0.md",
+      "summary": "1.1.0 GitHub Release 正文"
     }
   ],
   "verifications": [
     {
-      "command": "node --test --test-concurrency=1 tests/*.test.mjs mcp/tests/*.test.mjs",
+      "command": "ZIP 打包校验与本机备份升级核验（1.1.0）",
       "status": "passed",
-      "summary": "122/122 通过，0 失败",
+      "summary": "Skill ZIP 48 文件、MCP ZIP 2501 文件 CRC 与字节一致；Codex 与 Antigravity 插件目录各 48 文件及本地 MCP 2501 文件 SHA-256 一致；独立 MCP 5/5 通过；个人状态 508 文件摘要未变",
       "exit_code": 0,
-      "at": "2026-12-22T00:57:00+08:00"
+      "at": "2026-12-22T01:02:00+08:00"
     },
     {
-      "command": "Skill frontmatter 与本地 Markdown 链接校验",
-      "status": "passed",
-      "summary": "frontmatter 与全仓修改文件本地链接全部有效",
-      "exit_code": 0,
-      "at": "2026-12-22T00:57:00+08:00"
-    },
-    {
-      "command": "node --test --test-concurrency=1 D:\\VibeCoding-Project\\elx-magic-study\\tests\\blog-figures.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\blog-skill.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\classification.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\library.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\opencli.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\records.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\workbench.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\mcp\\tests\\mcp.test.mjs",
+      "command": "node --test --test-concurrency=1 tests/blog-figures.test.mjs tests/blog-skill.test.mjs tests/classification.test.mjs tests/library.test.mjs tests/opencli.test.mjs tests/records.test.mjs tests/workbench.test.mjs mcp/tests/mcp.test.mjs",
       "status": "passed",
       "exit_code": 0,
-      "at": "2026-12-21T16:58:08.165694Z",
-      "task_id": "0e92ff84d3c4d02190a4963c928d03bf2a6fbf68bbe7a7552622c26a7c90248f",
-      "fingerprint": "2fbfe585aaccfaf985d15eb513c22b94c18c93912d59f8d889a931d5255b78ef"
-    },
-    {
-      "command": "node --test --test-concurrency=1 D:\\VibeCoding-Project\\elx-magic-study\\tests\\blog-figures.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\blog-skill.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\classification.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\library.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\opencli.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\records.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\workbench.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\mcp\\tests\\mcp.test.mjs",
-      "status": "passed",
-      "exit_code": 0,
-      "at": "2026-12-21T16:58:50.019553Z",
-      "task_id": "0e92ff84d3c4d02190a4963c928d03bf2a6fbf68bbe7a7552622c26a7c90248f",
-      "fingerprint": "7e0c7acf7323ad9f4aacc059693d789c6a3a4b3cbd5718fbb2c9bce5111ebc0e"
-    },
-    {
-      "command": "python.exe -B -m unittest tests/test_file_import.py",
-      "status": "passed",
-      "exit_code": 0,
-      "at": "2026-12-21T16:58:52.184605Z",
-      "task_id": "0e92ff84d3c4d02190a4963c928d03bf2a6fbf68bbe7a7552622c26a7c90248f",
-      "fingerprint": "7e0c7acf7323ad9f4aacc059693d789c6a3a4b3cbd5718fbb2c9bce5111ebc0e"
+      "at": "2026-12-21T17:01:55.745862Z",
+      "task_id": "2a81238d3ee02102a45d815d85b0940de6b761b78160cd7afeca33d784ddcf1a",
+      "fingerprint": "fbfdc61bf9b843a722aaf5b45399ff8578554aeb396be3cf1307cb0600cf72c6"
     }
   ],
   "git": {
     "skill_created_branch": false,
     "branch": "main",
-    "last_commit": "c1306c2e200964f82080bb8a83fe5993a1723e88",
-    "last_commit_note": "独立组件标签的已核验源码提交，后续仅补收尾记录。",
+    "last_commit": "bc5f90e",
+    "last_commit_note": "REQ-028 模型原生视频解析前置确认与路由指引提交，待随 1.1.0 发布准备一并确认推送。",
     "repository": true
   },
   "remote": {
@@ -457,7 +436,18 @@
       "at": "2026-12-22T00:58:00+08:00",
       "event": "req028_video_parsing_strategy_completed",
       "summary": "补充模型原生看视频前置确认、交叉验证询问与 Gemini YouTube 优先路由指引；122/122 回归与链接校验通过，未改脚本协议、全局安装或远端发布。"
+    },
+    {
+      "event": "workflow_version_updated",
+      "from_version": "3.0",
+      "to_version": "3.2",
+      "at": "2026-12-21T16:58:52.325225Z"
+    },
+    {
+      "at": "2026-12-22T01:03:00+08:00",
+      "event": "v110_prepared_and_installed",
+      "summary": "1.1.0 本地打包校验与本机 Codex/Antigravity Skill 及独立 MCP 1.1.0 备份升级完成，个人状态 508 文件未变；远端发布清单待确认。"
     }
   ],
-  "updated_at": "2026-12-21T16:58:52.184605Z"
+  "updated_at": "2026-12-21T17:01:55.745862Z"
 }
