@@ -1,6 +1,6 @@
 # 魔法书屋 项目 SPEC
 
-更新日期：2026-12-22。魔法书屋主组件的最近正式版本为 1.0.2，默认使用 Skill＋CLI，MCP 由用户主动选择。书屋转博客独立组件已发布 0.2.0。项目采用用户指定的 **LEVEL 1**。[主组件回执](releases/RELEASE-1.0.2.md) · [书屋转博客回执](releases/RELEASE-STUDY-TO-BLOG-0.2.0.md)
+更新日期：2026-12-22。魔法书屋主组件的最近正式版本为 1.1.0，默认使用 Skill＋CLI，MCP 由用户主动选择。书屋转博客独立组件已发布 0.2.0。项目采用用户指定的 **LEVEL 1**。[主组件回执](releases/RELEASE-1.1.0.md) · [书屋转博客回执](releases/RELEASE-STUDY-TO-BLOG-0.2.0.md)
 
 本文件是当前产品与技术事实入口，兼任 LEVEL 1 Project Brief。历史演变见进度与决策台账；未来功能见路线图；方案不代表已实现。
 
@@ -20,11 +20,11 @@
 
 ## 2. 已有能力与边界
 
-REQ-028（仓库未发布指引改动）：补充模型原生看视频解析的前置确认与路由规则，详见 `skills/elx-magic-study/references/reading-tools.md`。新会话首次进入 Skill 前（及切换模型或执行视频解析前复核）须先确认当前模型／宿主是否具备直接观看与解析视频的能力；具备时询问用户是否与 Agent Reach 字幕交叉验证，并明确告知最终方案（双工具搭配、仅模型看视频，或无能力时回退至 Agent Reach 等字幕工具＋飞书 CLI）。使用 Gemini 时优先检查该视频在 YouTube 上是否有原视频，有则优先在 YouTube 解析，无则由模型从原网站观看。本轮仅更新 Skill 指引、模板与文档，沿用现有 `source-content` 覆盖协议并在 `--note` 写明采用方案，模型能力不写入 `onboarding.json`。
+REQ-028（1.1.0 已发布并同步本机）：补充模型原生看视频解析的前置确认与路由规则，详见 `skills/elx-magic-study/references/reading-tools.md`。新会话首次进入 Skill 前（及切换模型或执行视频解析前复核）须先确认当前模型／宿主是否具备直接观看与解析视频的能力；具备时询问用户是否与 Agent Reach 字幕交叉验证，并明确告知最终方案（双工具搭配、仅模型看视频，或无能力时回退至 Agent Reach 等字幕工具＋飞书 CLI）。使用 Gemini 时优先检查该视频在 YouTube 上是否有原视频，有则优先在 YouTube 解析，无则由模型从原网站观看。沿用现有 `source-content` 覆盖协议并在 `--note` 写明采用方案，模型能力不写入 `onboarding.json`。
 
 REQ-026／027 在同一仓库提供独立的 `elx-study-to-blog`。它通过现有魔法书屋的 search/fetch 读取选定笔记，按博客的 MDX 约束写稿，为每个二级标题制作专用说明图。脚本检查章节覆盖，读图核对语义，随后本地预览；安装器默认的 Skill 仍为魔法书屋。见[书屋转博客](../skills/elx-study-to-blog/SKILL.md)。
 
-REQ-025（仓库未发布改动）保留原始收藏理由并支持备注或标题检索；外部来源读本地带采集时间的快照。工作台可通过 asset-receipt 逐项登记图片和 PDF 并显示真实核验进度。字段、兼容性与验证见[实施记录](progress/PROG-020-capture-retrieval-assets.md)。
+REQ-025（随 1.1.0 已发布并同步本机）保留原始收藏理由并支持备注或标题检索；外部来源读本地带采集时间的快照。工作台可通过 asset-receipt 逐项登记图片和 PDF 并显示真实核验进度。字段、兼容性与验证见[实施记录](progress/PROG-020-capture-retrieval-assets.md)。
 
 REQ-024（1.0.2已发布并同步本机）：默认Skill＋CLI，MCP仅在用户明确选择时安装／配置／启用／使用；保留入口和简短可选提示，不阻塞首次使用。已有明确使用选择可沿用，禁用状态不自行恢复；未知写入仍沿原operation查证，MCP批准机制不变。安装器本来只复制Skill，本轮不改运行时代码。
 

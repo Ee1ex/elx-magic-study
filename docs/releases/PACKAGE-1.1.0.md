@@ -1,6 +1,6 @@
 # 1.1.0 包、安装与发布清单
 
-2026-12-22：用户要求按 ELX Level 完成收尾、同步本机 Skill 并准备更新 GitHub。ELX Level `version-bump` 依据自 `v1.0.2` 以来的 `feat` 提交（REQ-025、REQ-028）建议 `minor` 至 `1.1.0`。本地打包、逐成员校验与本机备份升级均已完成，具体远端发布动作待用户最终确认后执行。
+2026-12-22：用户要求按 ELX Level 完成收尾、同步本机 Skill 并准备更新 GitHub。ELX Level `version-bump` 依据自 `v1.0.2` 以来的 `feat` 提交（REQ-025、REQ-028）建议 `minor` 至 `1.1.0`。本地打包、逐成员校验与本机备份升级均已完成；用户随后确认远端清单，GitHub 推送、Tag、Release 与下载回读均已核验通过，见 [发布回执](RELEASE-1.1.0.md)。
 
 | 附件 | 字节 | SHA256 |
 |---|---:|---|

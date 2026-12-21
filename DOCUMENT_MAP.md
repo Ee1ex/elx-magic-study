@@ -1,6 +1,6 @@
 # 文档地图
 
-- 1.1.0 发布准备：[包、安装与发布清单](docs/releases/PACKAGE-1.1.0.md)、[Release说明](docs/releases/RELEASE-NOTES-1.1.0.md)。本机已备份同步，远端发布待确认。
+- 1.1.0：[包、安装与发布清单](docs/releases/PACKAGE-1.1.0.md)、[Release说明](docs/releases/RELEASE-NOTES-1.1.0.md)。本机已备份同步，远端已发布并下载核验，见 [发布回执](docs/releases/RELEASE-1.1.0.md)。
 
 - 模型原生视频解析前置确认与 Gemini YouTube 优先路由见 [REQ-028 实施记录](docs/progress/PROG-023-video-parsing-strategy.md) 与 [外部资料读取工具引导](skills/elx-magic-study/references/reading-tools.md)。
 

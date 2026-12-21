@@ -1,5 +1,7 @@
 # 进度与历史台账
 
+- 2026-12-22：1.1.0 `main`／注释 Tag `v1.1.0`／正式 Release 及 3 个附件经确认发布并下载核验一致；本机 Codex 与 Antigravity Skill 及独立 MCP 1.1.0 副本已完成备份升级，详见 [RELEASE-1.1.0](../releases/RELEASE-1.1.0.md)。
+
 - 2026-12-22：1.1.0 本地打包校验与本机两处 Skill 及本地 MCP 副本备份同步完成，远端待确认，见 [PACKAGE-1.1.0](../releases/PACKAGE-1.1.0.md)。
 
 - 2026-12-22 完成 [REQ-028 模型原生视频解析前置确认与路由规则](PROG-023-video-parsing-strategy.md)，更新 Skill 指引、模板与文档，未改动运行时脚本、全局安装或远端发布。
