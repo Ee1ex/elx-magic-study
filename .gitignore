@@ -9,3 +9,5 @@ docs/DELIVERY_*.md
 !.env.example
 node_modules/
 *.log
+__pycache__/
+*.pyc

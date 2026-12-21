@@ -12,7 +12,7 @@
 
 常见文件先按[文件与资源流程](files-and-assets.md)用MarkItDown准备正文及原件快照。读取网页时同时检查承载重要内容的图片和PDF入口，将选中图片的原生嵌入与PDF附件纳入同一预览；不能只在末尾保留源链接。资源有独立写入／回读记录，正文成功不代表图文资料整体完成。
 
-复用宿主已可用的网页、字幕和文件工具。没有适用工具时先读 [reading-tools.md](reading-tools.md)：缺 OpenCLI 优先引导 OpenCLIApp 内安装 CLI 和 Agent Skills，再核对桥接与目标试读；Agent Reach 按平台需要另行选择。用户拒绝可只存链接或提供正文。B站可通过 Agent Reach 的 bili/OpenCLI 路由获取；仅网页简介不算视频内容。字幕缺失时可登记待处理；需要转写服务、付款或外传资料时先说明并确认。图片、图表和操作画面不能由字幕臆测。
+复用模型原生看视频能力（经前置确认）及宿主已可用的网页、字幕和文件工具。处理视频前，按 [reading-tools.md](reading-tools.md) 的「视频解析前置确认与方案路由」沿用或复核本会话已告知的视频解析方案：先确认当前模型／宿主是否具备看视频能力；具备时按用户选择执行“仅模型看视频”或“模型看视频 + Agent Reach 字幕交叉验证”（若为 Gemini，尽量先查该视频在 YouTube 上是否有原视频，有则优先在 YouTube 解析，无则从原网站观看）；不具备看视频能力时回退到 Agent Reach（及可用 OpenCLI）读取字幕 + 飞书 CLI 既有链路。没有适用读取工具时按 [reading-tools.md](reading-tools.md) 引导：缺 OpenCLI 优先引导 OpenCLIApp 内安装 CLI 和 Agent Skills，再核对桥接与目标试读；Agent Reach 按平台需要另行选择。用户拒绝可只存链接或提供正文。B站可通过 Agent Reach 的 bili/OpenCLI 路由获取；仅网页简介不算视频内容。字幕缺失时可登记待处理；需要转写服务、付款或外传资料时先说明并确认。仅读字幕时，图片、图表和操作画面不能臆测；实际观看视频或完成交叉验证时，在 `source-content --note` 与笔记覆盖说明中如实写清采用方案、来源网址及差异。
 
 首次外部来源用 capture 登记。获取正文后用 source-content 记录覆盖范围和来源方式。已有飞书文档通过 sync/fetch 读取，不把原文重写成摘要。
 

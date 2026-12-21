@@ -1,5 +1,7 @@
 # 文档地图
 
+- 模型原生视频解析前置确认与 Gemini YouTube 优先路由见 [REQ-028 实施记录](docs/progress/PROG-023-video-parsing-strategy.md) 与 [外部资料读取工具引导](skills/elx-magic-study/references/reading-tools.md)。
+
 - [书屋转博客 0.2.0 独立发布与两篇博客草稿的归档回执](docs/releases/RELEASE-STUDY-TO-BLOG-0.2.0.md)。
 
 - 书屋转博客的[通用生图提示词](skills/elx-study-to-blog/references/illustrations.md)和[逐节配图验收](docs/progress/PROG-022-illustration-alignment.md)。

@@ -127,7 +127,7 @@ node scripts/install.mjs --apply
 
 小助手会检查连接，带你选知识库和保存位置。需要飞书授权时，会给你链接和二维码，由你亲自在飞书确认。0.6.0增加专用知识库引导：已有绑定直接复用；没有目标时先查找，确认后新建独立的「魔法书屋知识库」及首页。第一次使用还会主动问：“要不要开启定时整理？”你可以先不开启，照常使用。
 
-遇到读不了的文章、视频或评论，它会先检查现有工具。0.6.0优先引导缺少 OpenCLI 的用户下载 [OpenCLIApp 桌面版](https://opencli.info/download)：在软件内点击“安装／修复 CLI”，再到“功能 → OpenCLI Skills → 安装到 Claude／Agents…”安装配套指引，具体位置以当前界面为准。
+遇到读不了的文章、视频或评论，它会先检查现有工具。针对视频资料，新会话使用前会先确认当前模型自身是否具备看视频与解析视频的能力（如 Gemini、ChatGPT、6.3 Astra 等）：若具备，会询问你是否需要与 Agent Reach 读取的字幕交叉验证，并明确告知最终采用的方案；其中使用 Gemini 时会尽量先检查该视频在 YouTube 上是否有原视频，有则优先在 YouTube 解析，无则从原网站观看；若当前模型不具备看视频能力，则沿用 Agent Reach／OpenCLI 字幕读取与飞书 CLI。0.6.0优先引导缺少 OpenCLI 的用户下载 [OpenCLIApp 桌面版](https://opencli.info/download)：在软件内点击“安装／修复 CLI”，再到“功能 → OpenCLI Skills → 安装到 Claude／Agents…”安装配套指引，具体位置以当前界面为准。
 
 [OpenCLI](https://github.com/jackwener/OpenCLI) 配置还需要检查浏览器、扩展连接和当前 Agent 能否识别 Skills；由你本人登录平台，再实际试读目标内容。CLI 显示“已安装”不等于评论已经能读取。其他读取需求可按需选择 [Agent Reach](https://github.com/Panniantong/Agent-Reach)，不强制先安装它。暂不配置也可以先存链接，或直接提供正文。
 

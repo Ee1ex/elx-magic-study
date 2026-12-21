@@ -3,60 +3,78 @@
   "workflow_version": "3.0",
   "project_id": "elx-library-333a1b57",
   "level": 1,
-  "stage": "release-study-to-blog-0.2.0",
+  "stage": "req-028-video-parsing-strategy",
   "gate": null,
   "status": "completed",
-  "risk": "R3",
+  "risk": "R1",
   "execution_policy": "AUTO",
   "permissions": {
     "allow_push_own_branch": false,
     "allow_create_draft_pr": false
   },
   "current_task": {
-    "id": "CLOSE-STUDY-TO-BLOG-020",
+    "id": "REQ-028",
     "owner": "项目负责人（当前用户）",
-    "summary": "书屋转博客 0.2.0 独立发布、本地交付及两篇草稿 GitHub 分支归档完成",
-    "scope": "整理现有成品、只登记画风待办、上传 GitHub 并回读",
-    "out_of_scope": "重绘或调整提示词、生产博客上线、改动全局安装及个人飞书内容",
+    "summary": "补充模型原生看视频前置确认、交叉验证询问与 Gemini YouTube 优先路由指引",
+    "scope": "更新 Skill 指引、模板、README 文字与 LEVEL 1 项目文档，并完成回归与链接校验",
+    "out_of_scope": "修改脚本协议与 onboarding.json 结构、升级本机全局安装、发布 GitHub、改动真实飞书内容",
     "paths": [
+      "skills/elx-magic-study",
       "docs",
       "README.md",
-      "CHANGELOG.md",
       "DOCUMENT_MAP.md",
       ".elx-level"
     ],
-    "next_step": "配图画风待后续单独确定方向。"
+    "next_step": "按需确认是否同步本机 Skill 安装、本地提交或打包发布；既有书屋转博客配图画风待办保留。"
   },
   "artifacts": [
     {
-      "path": "docs/releases/RELEASE-STUDY-TO-BLOG-0.2.0.md",
-      "summary": "独立组件 Release、附件下载和博客草稿分支核验"
+      "path": "docs/progress/PROG-023-video-parsing-strategy.md",
+      "summary": "REQ-028 视频解析前置确认与 Gemini YouTube 优先路由规则实施与核验记录"
     },
     {
-      "path": "docs/ROADMAP.md",
-      "summary": "配图画风待优化"
+      "path": "skills/elx-magic-study/references/reading-tools.md",
+      "summary": "视频解析前置确认与方案路由规范正文"
     }
   ],
   "verifications": [
     {
-      "command": "书屋 CLI、MCP 和文件转换回归",
+      "command": "node --test --test-concurrency=1 tests/*.test.mjs mcp/tests/*.test.mjs",
       "status": "passed",
-      "summary": "117/117、5/5、7/7"
+      "summary": "122/122 通过，0 失败",
+      "exit_code": 0,
+      "at": "2026-12-22T00:57:00+08:00"
     },
     {
-      "command": "corepack pnpm check (Eelex Blog 独立草稿分支)",
+      "command": "Skill frontmatter 与本地 Markdown 链接校验",
       "status": "passed",
-      "summary": "46/46 与静态构建通过，4 条既有 lint 警告"
+      "summary": "frontmatter 与全仓修改文件本地链接全部有效",
+      "exit_code": 0,
+      "at": "2026-12-22T00:57:00+08:00"
     },
     {
-      "command": "GitHub Release 下载、逐文件比对和解包检查脚本",
+      "command": "node --test --test-concurrency=1 D:\\VibeCoding-Project\\elx-magic-study\\tests\\blog-figures.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\blog-skill.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\classification.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\library.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\opencli.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\records.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\workbench.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\mcp\\tests\\mcp.test.mjs",
       "status": "passed",
-      "summary": "ZIP 与摘要清单回读一致，6 个成员与标签 Git 内容相同；已归档草稿配图覆盖 3/3、5/5"
+      "exit_code": 0,
+      "at": "2026-12-21T16:58:08.165694Z",
+      "task_id": "0e92ff84d3c4d02190a4963c928d03bf2a6fbf68bbe7a7552622c26a7c90248f",
+      "fingerprint": "2fbfe585aaccfaf985d15eb513c22b94c18c93912d59f8d889a931d5255b78ef"
     },
     {
-      "command": "GitHub 草稿分支逐文件回读与线上 sitemap 核对",
+      "command": "node --test --test-concurrency=1 D:\\VibeCoding-Project\\elx-magic-study\\tests\\blog-figures.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\blog-skill.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\classification.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\library.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\opencli.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\records.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\tests\\workbench.test.mjs D:\\VibeCoding-Project\\elx-magic-study\\mcp\\tests\\mcp.test.mjs",
       "status": "passed",
-      "summary": "15 个变更文件一致，生产分支与站点地图和归档前相同"
+      "exit_code": 0,
+      "at": "2026-12-21T16:58:50.019553Z",
+      "task_id": "0e92ff84d3c4d02190a4963c928d03bf2a6fbf68bbe7a7552622c26a7c90248f",
+      "fingerprint": "7e0c7acf7323ad9f4aacc059693d789c6a3a4b3cbd5718fbb2c9bce5111ebc0e"
+    },
+    {
+      "command": "python.exe -B -m unittest tests/test_file_import.py",
+      "status": "passed",
+      "exit_code": 0,
+      "at": "2026-12-21T16:58:52.184605Z",
+      "task_id": "0e92ff84d3c4d02190a4963c928d03bf2a6fbf68bbe7a7552622c26a7c90248f",
+      "fingerprint": "7e0c7acf7323ad9f4aacc059693d789c6a3a4b3cbd5718fbb2c9bce5111ebc0e"
     }
   ],
   "git": {
@@ -434,7 +452,12 @@
       "at": "2026-11-20T18:29:54.211145+00:00",
       "event": "study_to_blog_020_github_verified",
       "summary": "上传独立安装包及 SHA256，归档博客草稿，画风意见仅作后续待办。"
+    },
+    {
+      "at": "2026-12-22T00:58:00+08:00",
+      "event": "req028_video_parsing_strategy_completed",
+      "summary": "补充模型原生看视频前置确认、交叉验证询问与 Gemini YouTube 优先路由指引；122/122 回归与链接校验通过，未改脚本协议、全局安装或远端发布。"
     }
   ],
-  "updated_at": "2026-11-20T18:29:54.211145+00:00"
+  "updated_at": "2026-12-21T16:58:52.184605Z"
 }
